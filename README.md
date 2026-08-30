@@ -22,7 +22,6 @@ PCSG01011/
     └── sharedassets0.assets.resS
 ```
 
-将 `PCSG01011` 目录放入 repatch 对应目录即可（详见 repatch 安装说明）。
 
 ## 免责声明
 
