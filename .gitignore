@@ -1,0 +1,4 @@
+# 打包产物（发布时作为 GitHub Release 附件提供）
+*.rar
+*.zip
+*.7z
